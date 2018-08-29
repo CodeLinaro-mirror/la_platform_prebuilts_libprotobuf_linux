@@ -1,0 +1,12 @@
+name: "protobuf"
+description:
+    "Prebuilts protoc binary and protobuf python library."
+
+third_party {
+  url {
+    type: GIT
+    value: "https://github.com/protocolbuffers/protobuf/releases/download/v3.6.1/"
+  }
+  version: "3.6.1"
+  last_upgrade_date { year: 2018 month: 8 day: 29 }
+}

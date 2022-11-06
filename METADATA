@@ -5,8 +5,8 @@ description:
 third_party {
   url {
     type: GIT
-    value: "https://github.com/protocolbuffers/protobuf/releases/download/v3.6.1/"
+    value: "https://github.com/protocolbuffers/protobuf/releases/download/v21.9/"
   }
-  version: "3.6.1"
-  last_upgrade_date { year: 2018 month: 8 day: 29 }
+  version: "21.9"
+  last_upgrade_date { year: 2022 month: 10 }
 }
